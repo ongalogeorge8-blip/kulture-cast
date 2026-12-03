@@ -10,8 +10,7 @@
   const videos = {
     B8n3CETZu_Y: 'Leadership beyond politics',
     GE6H7DMoaIY: 'Finding your voice in journalism',
-    xw13rSLrHWo: 'Beyond a hobby: a creative path',
-    '5kzmeduXikA': 'Jose Chameleone tribute mix'
+    xw13rSLrHWo: 'Beyond a hobby: a creative path'
   };
   let loaded = false, saved = null;
   const started = new Set();
