@@ -20,3 +20,44 @@
 }
 @media (prefers-reduced-motion:reduce) { .kc-falling-snow span { animation:none; top:12%; }.kc-falling-snow span:nth-child(3n+2){top:48%}.kc-falling-snow span:nth-child(3n){top:82%}.kc-twinkle{animation:none} }
 @media (max-width:400px) { .kc-christmas-moment { gap:12px; } .kc-tree-scene { flex-basis:118px; height:135px; }.kc-tree-scene img { width:118px; height:135px; }.kc-countdown strong {font-size:17px} }
+
+
+/* Small festive glass vignette for the home hero. */
+.hero .kc-christmas-moment {
+  width:min(560px,calc(100% - 12px));
+  max-width:560px;
+  padding:10px clamp(12px,2.6vw,22px);
+  border:1px solid rgba(255,255,255,.82);
+  border-radius:30px;
+  background:linear-gradient(145deg,rgba(255,255,255,.63),rgba(223,241,252,.56) 52%,rgba(255,255,255,.48));
+  box-shadow:0 16px 38px rgba(30,74,102,.12),inset 0 1px 0 rgba(255,255,255,.94),inset 0 -1px 0 rgba(109,165,196,.18);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  backdrop-filter:blur(14px) saturate(140%);
+}
+.hero .kc-tree-scene img { filter:drop-shadow(0 7px 13px rgba(190,142,43,.25)) drop-shadow(0 0 8px rgba(255,245,195,.40)); }
+.hero .kc-twinkle { text-shadow:0 0 7px rgba(255,231,139,.78),0 0 15px rgba(255,255,255,.64); }
+.hero .kc-countdown {
+  max-width:250px;
+  padding:14px 18px;
+  border:1px solid rgba(255,255,255,.82);
+  border-radius:22px;
+  background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(235,247,255,.68));
+  box-shadow:0 8px 20px rgba(31,75,103,.10),inset 0 1px 0 rgba(255,255,255,.94);
+  color:#173b53;
+  -webkit-backdrop-filter:blur(12px) saturate(135%);
+  backdrop-filter:blur(12px) saturate(135%);
+}
+.hero .kc-countdown strong { color:#123953; }
+.hero .kc-countdown small { color:#284c63; }
+.kc-gift-pile { filter:drop-shadow(0 5px 9px rgba(43,82,103,.16)); }
+.kc-falling-snow { z-index:5; }
+.kc-falling-snow span { opacity:.42; text-shadow:0 1px 3px rgba(36,91,122,.32),0 0 7px rgba(255,255,255,.76); }
+@media (prefers-reduced-transparency:reduce) {
+  .hero .kc-christmas-moment { background:#edf6fb; -webkit-backdrop-filter:none; backdrop-filter:none; }
+  .hero .kc-countdown { background:#fff; -webkit-backdrop-filter:none; backdrop-filter:none; }
+}
+@media (max-width:620px) {
+  .hero .kc-christmas-moment { width:calc(100% - 12px); gap:10px; padding:8px 10px; border-radius:24px; }
+  .hero .kc-countdown { padding:11px 12px; border-radius:18px; }
+  .hero .kc-countdown small { font-size:11px; }
+}

@@ -88,3 +88,56 @@
 .kc-snow-drift span:nth-child(4) { left:84%; }
 .kc-snow-drift span:nth-child(5) { left:94%; }
 @media (max-width:620px) { .hero > .wrap::before { width:150px; height:52px; margin-bottom:14px; } }
+
+
+/* Christmas Liquid Glass layer — festive-only; shared site glass remains untouched. */
+.hero .kc-holiday-ornaments {
+  filter: drop-shadow(0 9px 18px rgba(35, 83, 112, .14));
+  animation-duration: 7.2s;
+}
+.hero .kc-holiday-ornaments::before,
+.hero .kc-holiday-ornaments::after {
+  border-radius: 0 0 50% 50%;
+  filter: drop-shadow(0 3px 5px rgba(19, 63, 83, .22));
+  text-shadow: 0 1px 5px rgba(255,255,255,.88), 0 1px 8px rgba(20,76,85,.5);
+  background:
+    radial-gradient(ellipse at 32% 24%, rgba(255,255,255,.98) 0 5%, rgba(255,255,255,.52) 10%, transparent 19%),
+    radial-gradient(circle at 42% 39%, #d8fff4 0%, #67d8c9 23%, #21a89e 48%, #087078 70%, rgba(7,103,107,.28) 74%, transparent 78%) center bottom / 30px 30px no-repeat,
+    linear-gradient(90deg, transparent 0 45%, rgba(255,255,255,.9) 48% 53%, transparent 56%) center top / 2px 60px no-repeat;
+}
+.hero .kc-holiday-ornaments::after {
+  background:
+    radial-gradient(ellipse at 32% 24%, rgba(255,255,255,.98) 0 5%, rgba(255,255,255,.58) 10%, transparent 19%),
+    radial-gradient(circle at 42% 39%, #fff9db 0%, #f5d77c 23%, #dba52e 48%, #a76812 70%, rgba(167,100,18,.24) 74%, transparent 78%) center bottom / 30px 30px no-repeat,
+    linear-gradient(90deg, transparent 0 45%, rgba(255,255,255,.9) 48% 53%, transparent 56%) center top / 2px 46px no-repeat;
+}
+@media (prefers-reduced-motion:no-preference) {
+  @keyframes kc-ornaments-sway { from { transform: rotate(-1.2deg); } to { transform: rotate(1.2deg); } }
+  @keyframes kc-extra-sway { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+}
+.kc-snow-drift span { color:#dff6ff; text-shadow:0 1px 4px rgba(27,91,126,.25),0 0 10px rgba(255,255,255,.72); }
+.kc-snow-drift::after,.hero > .wrap::before { filter:drop-shadow(0 5px 8px rgba(30,81,111,.18)); }
+body .kc-christmas-greeting {
+  display:block;
+  width:min(1280px,calc(100% - 32px));
+  margin:8px auto 12px;
+  padding:11px clamp(18px,3vw,34px);
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.72);
+  border-bottom:1px solid rgba(255,255,255,.56);
+  border-radius:999px;
+  background:linear-gradient(115deg,rgba(12,75,57,.94),rgba(24,111,81,.88) 48%,rgba(14,79,61,.93));
+  box-shadow:0 12px 30px rgba(13,65,52,.22),inset 0 1px 0 rgba(255,255,255,.52),inset 0 -1px 0 rgba(7,62,48,.18);
+  color:#fffdf4;
+  text-shadow:0 1px 5px rgba(3,40,30,.42);
+  -webkit-backdrop-filter:blur(20px) saturate(145%);
+  backdrop-filter:blur(20px) saturate(145%);
+}
+body .kc-christmas-greeting .kc-festive-star { color:#ffe3a0; text-shadow:0 0 9px rgba(255,227,160,.62); }
+body .kc-christmas-greeting::before,body .kc-christmas-greeting::after { opacity:.48; text-shadow:0 0 8px rgba(255,226,163,.46); }
+@media (prefers-reduced-transparency:reduce) {
+  body .kc-christmas-greeting { background:#155b43; -webkit-backdrop-filter:none; backdrop-filter:none; }
+}
+@media (max-width:620px) {
+  body .kc-christmas-greeting { width:calc(100% - 20px); margin:6px auto 10px; padding:9px 17px; border-radius:20px; font-size:12px; }
+}

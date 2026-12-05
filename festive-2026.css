@@ -9,3 +9,12 @@
 @media (prefers-reduced-motion:no-preference){.hero::after{animation:kc-festive-glow 5s ease-in-out infinite alternate}@keyframes kc-festive-glow{from{opacity:.56}to{opacity:.92}}}
 @media(max-width:620px){.hero::after{width:128px;height:110px;right:5px;opacity:.48;animation:none}.kc-christmas-greeting::before,.kc-christmas-greeting::after{content:"✦";letter-spacing:0}.kc-christmas-greeting::before{left:10px}.kc-christmas-greeting::after{right:10px}}
 @media (prefers-reduced-motion:reduce){.hero::after{animation:none}}
+
+
+/* Frosted winter-light accents, confined to seasonal artwork. */
+.hero::after {
+  filter:drop-shadow(0 0 12px rgba(255,255,255,.68)) drop-shadow(0 5px 12px rgba(41,113,157,.13));
+}
+@media (max-width:620px) {
+  .hero::after { filter:drop-shadow(0 0 8px rgba(255,255,255,.72)); }
+}
