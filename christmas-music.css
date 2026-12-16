@@ -1,0 +1,64 @@
+/* Compact, fixed Christmas music control; it stays out of normal page flow. */
+.kc-christmas-music[hidden],
+.kc-christmas-music__panel[hidden] { display: none !important; }
+.kc-christmas-music {
+  --kc-music-gold: #d8bc7c;
+  --kc-music-cream: #f8f1e2;
+  position: fixed;
+  z-index: 30;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  color: var(--kc-music-cream);
+  font: 13px/1.4 Arial, Helvetica, sans-serif;
+}
+.kc-christmas-music__toggle {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  margin-left: auto;
+  color: var(--kc-music-cream);
+  background: #282116;
+  border: 1px solid var(--kc-music-gold);
+  border-radius: 50%;
+  box-shadow: 0 3px 12px #0005;
+  cursor: pointer;
+  font-size: 19px;
+}
+.kc-christmas-music__panel {
+  position: absolute;
+  right: 0;
+  bottom: 58px;
+  width: 218px;
+  padding: 13px;
+  background: #282116;
+  border: 1px solid rgb(216 188 124 / 72%);
+  border-radius: 12px;
+  box-shadow: 0 6px 24px #0005;
+}
+.kc-christmas-music__title { margin: 0 0 10px; color: var(--kc-music-gold); font-weight: 700; }
+.kc-christmas-music__controls { display: flex; gap: 9px; }
+.kc-christmas-music__controls button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  color: var(--kc-music-cream);
+  background: #ffffff0b;
+  border: 1px solid rgb(216 188 124 / 65%);
+  border-radius: 50%;
+  cursor: pointer;
+  font: 700 15px/1 Arial, Helvetica, sans-serif;
+}
+.kc-christmas-music button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.kc-christmas-music button:hover { color: #211b12; background: var(--kc-music-gold); }
+.kc-christmas-music__status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 480px) {
+  .kc-christmas-music { right: max(10px, env(safe-area-inset-right)); bottom: max(10px, env(safe-area-inset-bottom)); }
+  .kc-christmas-music__toggle { width: 46px; height: 46px; }
+  .kc-christmas-music__panel { bottom: 54px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kc-christmas-music *, .kc-christmas-music *::before, .kc-christmas-music *::after { scroll-behavior: auto; }
+}
