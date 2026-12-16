@@ -1,0 +1,69 @@
+/* Preview-only, photo-inspired glass system. Appended after all earlier theme styles. */
+:root{--glass-ink:#f8f3e9;--glass-sub:#e3d8c6;--glass-gold:#efcf91;--glass-line:rgba(255,235,199,.23);--glass-dark:#060912;--ink:#f8f3e9}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif!important;background:#070a12!important;color:var(--glass-ink)!important}
+/* Transparent layers, with opaque fallbacks below. */
+header{background:rgba(6,8,13,.58)!important;backdrop-filter:blur(30px) saturate(160%);-webkit-backdrop-filter:blur(30px) saturate(160%);border-bottom:1px solid rgba(247,222,174,.17)!important;box-shadow:0 8px 32px rgba(0,0,0,.28)!important}
+header nav.wrap{min-height:68px}
+header .brand,header .links a{color:#fbf6ed!important}
+header .brand img{background:#fff;border-radius:50%;padding:3px}
+header .links a{opacity:.84}
+header .links a:hover{opacity:1;color:#efd09a!important}
+.kc-mobile-menu summary,.kc-menu-panel{background:rgba(35,35,38,.88)!important;color:#f9f5ed!important;border:1px solid rgba(255,228,179,.3)!important;box-shadow:inset 0 1px 1px rgba(255,255,255,.22),0 12px 36px #0007!important}
+.kc-menu-panel a{color:#fff8eb!important}
+.kc-christmas-greeting{color:#fbe7bf!important;background:linear-gradient(90deg,rgba(53,38,20,.84),rgba(16,20,32,.9),rgba(53,38,20,.84))!important;border-bottom:1px solid rgba(255,231,183,.17)!important}
+.kc-greeting-support{color:#f7e5c5!important}
+/* Four supplied photos are embedded in the preview; they remain background, not flat tiles. */
+.hero,.about,.statement,.contact{isolation:isolate;position:relative!important;overflow:hidden!important;background:#080a0e!important}
+.hero::before,.about::before,.statement::before,.contact::before{content:''!important;display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:-1!important;opacity:1!important;mask-image:none!important;-webkit-mask-image:none!important;transform:none!important;pointer-events:none!important}
+.hero::before{background:linear-gradient(90deg,rgba(3,5,9,.80) 0%,rgba(4,5,9,.68) 45%,rgba(4,5,9,.16) 100%),linear-gradient(0deg,#080a0e 0%,transparent 30%),var(--ornaments) right 22% / auto 125% no-repeat!important}
+.about::before{background:linear-gradient(90deg,rgba(7,10,23,.90),rgba(7,10,23,.70) 55%,rgba(7,10,23,.35)),var(--navy) right center / auto 130% no-repeat!important}
+.statement::before{background:linear-gradient(90deg,rgba(8,8,11,.90),rgba(8,8,11,.68),rgba(8,8,11,.50)),var(--gold) center 43% / cover no-repeat!important}
+.contact::before{background:linear-gradient(90deg,rgba(6,8,15,.94),rgba(6,8,15,.76),rgba(6,8,15,.55)),var(--lantern) right 40% / cover no-repeat!important}
+.hero{min-height:680px;padding-block:64px 110px!important}
+.hero .wrap,.about .wrap,.statement .wrap,.contact .wrap{position:relative;z-index:1}
+.hero-grid{align-items:center!important;gap:clamp(32px,5vw,80px)!important}
+.hero-grid>div:first-child{padding:clamp(24px,3.5vw,48px)!important;border-radius:32px!important;background:linear-gradient(135deg,rgba(132,117,95,.18),rgba(23,27,35,.35) 46%,rgba(8,10,15,.47))!important;border:1px solid rgba(255,238,203,.23)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 24px 70px rgba(0,0,0,.34)!important;backdrop-filter:blur(22px) saturate(135%);-webkit-backdrop-filter:blur(22px) saturate(135%)}
+.hero h1{font-size:clamp(42px,5.3vw,75px)!important;line-height:1.03!important;letter-spacing:-.055em!important;text-wrap:balance;color:#fffaf1!important}
+.hero h1 em{color:#f4d59a!important;font-style:normal!important}
+.hero-copy,.hero .kc-hero-season-copy{color:#f6ead8!important}
+.hero .eyebrow,.eyebrow{color:#efd098!important}
+.kc-hero-legacyline{color:#e6c482!important}
+.logo-card{background:linear-gradient(145deg,rgba(247,238,221,.22),rgba(184,151,98,.10) 35%,rgba(18,25,39,.4))!important;border:1px solid rgba(255,246,225,.35)!important;border-radius:36px!important;box-shadow:inset 0 2px 1px rgba(255,255,255,.34),0 28px 85px #0009!important;backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%)}
+.logo-card img{background:#fff;border-radius:50%;padding:12px;box-shadow:0 15px 45px #0008}
+.kc-christmas-moment,.hero-meta{background:linear-gradient(135deg,rgba(239,222,185,.2),rgba(25,29,35,.42))!important;color:#fff7e7!important;border:1px solid rgba(250,227,179,.30)!important;border-radius:24px!important;box-shadow:inset 0 1px 0 #ffffff55,0 18px 45px #0006!important;backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%)}
+.kc-christmas-moment small{color:#eee1d0!important}
+/* A consistent dark canvas and pearlescent glass across every section. */
+.episodes#updates,.kc-stories,.services,.podcast,.episodes#episodes,.social-highlights,.values,.team,footer{background:radial-gradient(ellipse at 88% 10%,rgba(163,112,54,.13),transparent 34%),linear-gradient(145deg,#090d19,#10131a 56%,#090b11)!important;color:#f8f3e9!important}
+.about,.statement,.contact{color:#f8f3e9!important}
+main section h2,main section h3,main section p,main section strong,main section .section-head,main section .section-head p{color:inherit}
+section h2{letter-spacing:-.045em!important}
+.kc-tribute-feature,.kc-story,.service,.episode-card,.social-work,.value,.person,.statement-grid article,.contact-box{color:#f8f3e9!important;background:linear-gradient(145deg,rgba(213,206,190,.16) 0%,rgba(104,103,107,.12) 42%,rgba(21,27,39,.64) 100%)!important;border:1px solid rgba(255,234,194,.22)!important;border-radius:24px!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 18px 50px rgba(0,0,0,.24)!important;backdrop-filter:blur(20px) saturate(140%);-webkit-backdrop-filter:blur(20px) saturate(140%);overflow:hidden}
+.kc-story h3,.service h3,.episode-card h3,.social-work h3,.value h3,.person h3,.statement-grid h3,.contact-box strong,.kc-tribute-copy h3{color:#fffaf0!important}
+.kc-story p,.service p,.episode-card p,.social-work p,.value p,.statement-grid p,.contact-box p,.kc-tribute-copy p{color:#e5ded2!important}
+.kc-story a,.episode-link,.contact-box a:not(.btn),.kc-tribute-copy a{color:#f2d198!important}
+.kc-story-top{background:linear-gradient(135deg,rgba(218,170,94,.20),rgba(13,22,40,.45))!important;color:#f7dca8!important;border-bottom:1px solid rgba(255,230,180,.14)!important}
+.service b,.value b,.person .role,.statement-grid small{color:#edc783!important}
+.about-grid,.podcast-list div{border-color:rgba(255,223,168,.2)!important;color:#eee6d9!important}
+.podcast-label{background:linear-gradient(140deg,rgba(235,205,146,.18),rgba(49,53,71,.3))!important;color:#f1d6a4!important;border:1px solid rgba(255,236,198,.25)!important;border-radius:24px!important}
+.btn,header .btn{background:linear-gradient(135deg,#f7dfab,#c89953)!important;border:1px solid rgba(255,243,216,.75)!important;color:#1b160e!important;border-radius:999px!important;box-shadow:inset 0 1px 0 #fff9,0 8px 26px #0005!important}
+.btn.alt{background:rgba(255,255,255,.09)!important;border:1px solid rgba(255,235,204,.5)!important;color:#fff9ef!important;backdrop-filter:blur(12px)}
+.btn:hover{filter:brightness(1.12)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #fff!important;outline-offset:3px!important}
+footer,.footer-row,.socials a,.kc-privacy-footer a{color:#f2e6d5!important}
+#kc-consent,#kc-privacy{color:#201b14!important;color-scheme:light}
+@media(max-width:760px){
+ .hero{min-height:0!important;padding:42px 0 72px!important}
+ .hero::before{background:linear-gradient(180deg,rgba(4,5,9,.20),rgba(4,5,9,.65) 46%,#080a0e 100%),var(--ornaments) center top / 100% auto no-repeat!important}
+ .hero-grid{gap:22px!important}
+ .hero-grid>div:first-child{padding:24px 22px!important;border-radius:25px!important}
+ .hero h1{font-size:clamp(37px,10.6vw,52px)!important;line-height:1.04!important}
+ .logo-card{max-width:290px!important;margin-inline:auto!important;padding:25px!important;border-radius:28px!important}
+ .logo-card img{max-width:190px!important}
+ .kc-christmas-greeting{padding:9px 16px!important}
+ .kc-christmas-moment{margin-bottom:18px!important}
+ .about::before{background:linear-gradient(90deg,rgba(7,10,23,.86),rgba(7,10,23,.58)),var(--navy) right center / auto 100% no-repeat!important}
+ .contact::before{background:linear-gradient(90deg,rgba(6,8,15,.85),rgba(6,8,15,.65)),var(--lantern) 65% center / cover no-repeat!important}
+}
+@media(prefers-reduced-transparency:reduce){header,.hero-grid>div:first-child,.logo-card,.kc-christmas-moment,.hero-meta,.kc-tribute-feature,.kc-story,.service,.episode-card,.social-work,.value,.person,.statement-grid article,.contact-box{background:#151923!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
