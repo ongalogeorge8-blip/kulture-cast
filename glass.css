@@ -1,41 +1,12 @@
-/* Kulture Cast glass treatment: cool blue and silver, while retaining the site’s brand, without extra assets. */
-:root{--glass-light:rgba(228,242,253,.88);--glass-border:rgba(54,101,143,.32);--glass-shadow:0 12px 32px rgba(30,63,93,.14),inset 0 1px 0 rgba(255,255,255,.38)}
-/* Solid, readable surfaces are the default for browsers without backdrop filters. */
-.hero{background:radial-gradient(circle at 96% 12%,#72b9ee66 0 3px,transparent 4px),radial-gradient(circle at 91% 22%,#9baec366 0 4px,transparent 5px),radial-gradient(circle at 85% 9%,#4598c855 0 3px,transparent 4px),radial-gradient(ellipse at 80% 22%,#a8cfe9 0,transparent 40%),radial-gradient(ellipse at 10% 80%,#d6e8f6 0,transparent 42%),linear-gradient(120deg,#f3f8fc,#dfedf7 70%,#c9deed)}
-header:not(.site-header),.site-header{background:#eaf3fa;border-bottom:1px solid #a9c2d5}
-.hero .logo-card{background:#f4f9ff;border:8px solid #f4f9ff;border-radius:18px;box-shadow:0 20px 45px #1c46662e,10px 10px 0 #4c7c9d;overflow:hidden}
-.hero .logo-card img{border-radius:10px}
-.kc-stories,.services,.episodes,.about,.team,.values,.social-highlights{background-image:radial-gradient(ellipse at 10% 12%,rgba(83,159,211,.24),transparent 42%),radial-gradient(ellipse at 95% 80%,rgba(94,133,164,.16),transparent 45%)}
-.service,.kc-story,.episode-card,.person,.value,.social-work:not(.poster){background:#eff7fc;border:1px solid var(--glass-border);border-radius:14px;box-shadow:var(--glass-shadow);overflow:hidden}
-.service{border-top:4px solid #377ca8}.kc-story-top{border-radius:13px 13px 0 0}.value-grid{gap:12px;border:0}.value:nth-child(odd){background:#e6f1f8}.person{border-top:4px solid #315c7a}.person:nth-child(2),.person:nth-child(5){border-top-color:#3d84a9}
-.statement-grid{gap:14px;background:transparent}.statement article,.statement article:last-child{border:1px solid #ffffff45;border-radius:14px;box-shadow:0 14px 32px #17151130,inset 0 1px 0 #ffffff35}.statement article{background:#183a55}.statement article:last-child{background:#255c7c}
-.contact{background-image:radial-gradient(ellipse at 12% 18%,#b5d8ef 0,transparent 50%),radial-gradient(ellipse at 90% 80%,#6ca5c9 0,transparent 45%)}
-.contact-box{background:#122f46;border:1px solid #ffffff55;border-radius:16px;box-shadow:0 14px 35px #315c7a38,inset 0 1px 0 #ffffff35}
-.social-work.poster{border-radius:14px;overflow:hidden}
-.kc-mobile-menu .kc-menu-panel{background:#eff7fc;border-radius:12px}
-/* Editorial pages share the same visual language, with high-contrast reading surfaces. */
-.site-header+.hero,.site-header~main .hero{border-bottom:1px solid #a9c2d5}
-.article-layout article{background:#eff7fc;border:1px solid var(--glass-border);border-radius:16px;padding:clamp(20px,3vw,36px);box-shadow:var(--glass-shadow)}
-.toc{background:#eff7fc;border:1px solid var(--glass-border);border-top:3px solid #3d84a9;border-radius:12px;padding:18px;box-shadow:var(--glass-shadow)}
-.next{border-radius:0 12px 12px 0}
-@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
- header:not(.site-header),.site-header{background:rgba(232,243,251,.91);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
- .hero .logo-card{background:rgba(237,247,255,.84);border-color:rgba(237,247,255,.84);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
- .service,.kc-story,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{background:var(--glass-light);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
- .episode-card{background:var(--glass-light)}
- .statement article{background:rgba(24,58,85,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
- .statement article:last-child{background:rgba(37,92,124,.96)}
- .contact-box{background:rgba(18,47,70,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
- .kc-mobile-menu .kc-menu-panel{background:rgba(239,247,252,.98)}
+/* Kulture Cast glass treatment: cool blue and silver,while retaining the site’s brand,without extra assets. */
+:root{--glass-light:rgba(228,242,253,.88);--glass-border:rgba(54,101,143,.32);--glass-shadow:0 12px 32px rgba(30,63,93,.14),inset 0 1px 0 rgba(255,255,255,.38)}/* Solid,readable surfaces are the default for browsers without backdrop filters. */
+.hero{background:radial-gradient(circle at 96% 12%,#72b9ee66 0 3px,transparent 4px),radial-gradient(circle at 91% 22%,#9baec366 0 4px,transparent 5px),radial-gradient(circle at 85% 9%,#4598c855 0 3px,transparent 4px),radial-gradient(ellipse at 80% 22%,#a8cfe9 0,transparent 40%),radial-gradient(ellipse at 10% 80%,#d6e8f6 0,transparent 42%),linear-gradient(120deg,#f3f8fc,#dfedf7 70%,#c9deed)}header:not(.site-header),.site-header{background:#eaf3fa;border-bottom:1px solid #a9c2d5}.hero .logo-card{background:#f4f9ff;border:8px solid #f4f9ff;border-radius:18px;box-shadow:0 20px 45px #1c46662e,10px 10px 0 #4c7c9d;overflow:hidden}.hero .logo-card img{border-radius:10px}.kc-stories,.services,.episodes,.about,.team,.values,.social-highlights{background-image:radial-gradient(ellipse at 10% 12%,rgba(83,159,211,.24),transparent 42%),radial-gradient(ellipse at 95% 80%,rgba(94,133,164,.16),transparent 45%)}.service,.kc-story,.episode-card,.person,.value,.social-work:not(.poster){background:#eff7fc;border:1px solid var(--glass-border);border-radius:14px;box-shadow:var(--glass-shadow);overflow:hidden}.service{border-top:4px solid #377ca8}.kc-story-top{border-radius:13px 13px 0 0}.value-grid{gap:12px;border:0}.value:nth-child(odd){background:#e6f1f8}.person{border-top:4px solid #315c7a}.person:nth-child(2),.person:nth-child(5){border-top-color:#3d84a9}.statement-grid{gap:14px;background:transparent}.statement article,.statement article:last-child{border:1px solid #ffffff45;border-radius:14px;box-shadow:0 14px 32px #17151130,inset 0 1px 0 #ffffff35}.statement article{background:#183a55}.statement article:last-child{background:#255c7c}.contact{background-image:radial-gradient(ellipse at 12% 18%,#b5d8ef 0,transparent 50%),radial-gradient(ellipse at 90% 80%,#6ca5c9 0,transparent 45%)}.contact-box{background:#122f46;border:1px solid #ffffff55;border-radius:16px;box-shadow:0 14px 35px #315c7a38,inset 0 1px 0 #ffffff35}.social-work.poster{border-radius:14px;overflow:hidden}.kc-mobile-menu .kc-menu-panel{background:#eff7fc;border-radius:12px}/* Editorial pages share the same visual language,with high-contrast reading surfaces. */
+.site-header+.hero,.site-header~main .hero{border-bottom:1px solid #a9c2d5}.article-layout article{background:#eff7fc;border:1px solid var(--glass-border);border-radius:16px;padding:clamp(20px,3vw,36px);box-shadow:var(--glass-shadow)}.toc{background:#eff7fc;border:1px solid var(--glass-border);border-top:3px solid #3d84a9;border-radius:12px;padding:18px;box-shadow:var(--glass-shadow)}.next{border-radius:0 12px 12px 0}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header:not(.site-header),.site-header{background:rgba(232,243,251,.91);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}.hero .logo-card{background:rgba(237,247,255,.84);border-color:rgba(237,247,255,.84);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}.service,.kc-story,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{background:var(--glass-light);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.episode-card{background:var(--glass-light)}.statement article{background:rgba(24,58,85,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.statement article:last-child{background:rgba(37,92,124,.96)}.contact-box{background:rgba(18,47,70,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}.kc-mobile-menu .kc-menu-panel{background:rgba(239,247,252,.98)}
 }
-@media (prefers-reduced-transparency:reduce){
- header:not(.site-header),.site-header,.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc,.kc-mobile-menu .kc-menu-panel{background:#eff7fc;-webkit-backdrop-filter:none;backdrop-filter:none}
- .hero .logo-card{background:#f4f9ff;border-color:#f4f9ff;-webkit-backdrop-filter:none;backdrop-filter:none}
- .statement article{background:#183a55;-webkit-backdrop-filter:none;backdrop-filter:none}.statement article:last-child{background:#255c7c}.contact-box{background:#122f46;-webkit-backdrop-filter:none;backdrop-filter:none}
+@media (prefers-reduced-transparency:reduce){header:not(.site-header),.site-header,.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc,.kc-mobile-menu .kc-menu-panel{background:#eff7fc;-webkit-backdrop-filter:none;backdrop-filter:none}.hero .logo-card{background:#f4f9ff;border-color:#f4f9ff;-webkit-backdrop-filter:none;backdrop-filter:none}.statement article{background:#183a55;-webkit-backdrop-filter:none;backdrop-filter:none}.statement article:last-child{background:#255c7c}.contact-box{background:#122f46;-webkit-backdrop-filter:none;backdrop-filter:none}
 }
-@media(max-width:620px){.hero .logo-card{border-width:6px;box-shadow:0 12px 28px #1c46662e,7px 7px 0 #4c7c9d}.value-grid{gap:10px}.article-layout article{padding:20px}}
-
-/* Gentle, short-lived motion: text remains visible and settles after 4.5 seconds. */
+@media(max-width:620px){.hero .logo-card{border-width:6px;box-shadow:0 12px 28px #1c46662e,7px 7px 0 #4c7c9d}.value-grid{gap:10px}.article-layout article{padding:20px}}/* Gentle,short-lived motion: text remains visible and settles after 4.5 seconds. */
 @media (prefers-reduced-motion: no-preference){
  @keyframes kcWordSway{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
  @keyframes kcRibbonSway{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
@@ -47,11 +18,8 @@ header:not(.site-header),.site-header{background:#eaf3fa;border-bottom:1px solid
  @media (hover:hover){.service:hover,.kc-story:hover,.person:hover,.value:hover,.social-work:not(.poster):hover,.statement article:hover,.toc:hover{transform:translateY(-3px)}}
  .kc-story:focus-within,.social-work:not(.poster):focus-within{transform:translateY(-3px)}
 }
-@media (prefers-reduced-data: reduce){.hero h1 .title-line:last-child,.site-header ~ main .hero h1 span,.marquee.marquee span,.hero .logo-card{animation:none!important}.service,.kc-story,.person,.value,.social-work:not(.poster),.statement article,.toc{transition:none!important}}
-/* Prevent intrinsic card sizing from widening narrow screens. */
-@media(max-width:620px){.statement-grid{grid-template-columns:minmax(0,1fr)}.statement article{min-width:0;overflow-wrap:anywhere}}
-
-/* Liquid-glass accents: bright silver edges and softly refracted blue colour, never an overlay on content. */
+@media (prefers-reduced-data: reduce){.hero h1 .title-line:last-child,.site-header ~ main .hero h1 span,.marquee.marquee span,.hero .logo-card{animation:none!important}.service,.kc-story,.person,.value,.social-work:not(.poster),.statement article,.toc{transition:none!important}}/* Prevent intrinsic card sizing from widening narrow screens. */
+@media(max-width:620px){.statement-grid{grid-template-columns:minmax(0,1fr)}.statement article{min-width:0;overflow-wrap:anywhere}}/* Liquid-glass accents: bright silver edges and softly refracted blue colour,never an overlay on content. */
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
  header:not(.site-header),.site-header{
   background-color:rgba(232,243,251,.92);
@@ -71,17 +39,12 @@ header:not(.site-header),.site-header{background:#eaf3fa;border-bottom:1px solid
 }
 @media (prefers-reduced-motion:no-preference){
  @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  @keyframes kcLiquidGlint{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
-  header:not(.site-header),.site-header{animation:kcLiquidGlint 18s ease-in-out infinite}
+  @keyframes kcLiquidGlint{0%,100%{background-position:0% 0}50%{background-position:100% 0}}header:not(.site-header),.site-header{animation:kcLiquidGlint 18s ease-in-out infinite}
  }
 }
-@media (prefers-reduced-transparency:reduce){
- header:not(.site-header),.site-header,.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{background:#eff7fc;-webkit-backdrop-filter:none;backdrop-filter:none}
- header:not(.site-header),.site-header{animation:none}
+@media (prefers-reduced-transparency:reduce){header:not(.site-header),.site-header,.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{background:#eff7fc;-webkit-backdrop-filter:none;backdrop-filter:none}header:not(.site-header),.site-header{animation:none}
 }
-@media (prefers-reduced-data:reduce){header:not(.site-header),.site-header{animation:none}}
-
-/* More visible frosted glass, with cool blue highlights and silver reflections.
+@media (prefers-reduced-data:reduce){header:not(.site-header),.site-header{animation:none}}/* More visible frosted glass,with cool blue highlights and silver reflections.
    The video-card surface is deliberately not blurred: filtering its ancestors
    would change the containing block of the floating player. */
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
@@ -113,63 +76,37 @@ header:not(.site-header),.site-header{background:#eaf3fa;border-bottom:1px solid
  .statement article{background:rgba(24,58,85,.97);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 16px 34px #142b4040,inset 0 1px 0 #ffffff40,inset 1px 0 0 #ffffff20}
  .statement article:last-child{background:rgba(37,92,124,.97)}
  .contact-box{background:rgba(18,47,70,.96);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 18px 40px #315c7a55,inset 0 1px 0 #ffffff40,inset 1px 0 0 #ffffff20}
-}
-/* Keep mobile compositing lighter without changing the player or its parents. */
+}/* Keep mobile compositing lighter without changing the player or its parents. */
 @media(max-width:620px){
  @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   header:not(.site-header),.site-header,.hero .logo-card,.service,.kc-story,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc,.statement article,.contact-box{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
   .hero .logo-card{box-shadow:0 12px 28px #315c7a38,7px 7px 0 #4c7c9d,inset 0 1px 0 rgba(255,255,255,.38)}
  }
-}
-/* Restore fully opaque surfaces and remove all filters for this preference. */
+}/* Restore fully opaque surfaces and remove all filters for this preference. */
 @media (prefers-reduced-transparency:reduce){
  header:not(.site-header),.site-header,.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc,.kc-mobile-menu .kc-menu-panel{background:#eff7fc;-webkit-backdrop-filter:none;backdrop-filter:none}
  .hero .logo-card{background:#f4f9ff;border-color:#f4f9ff;-webkit-backdrop-filter:none;backdrop-filter:none}
  .statement article{background:#183a55;-webkit-backdrop-filter:none;backdrop-filter:none}.statement article:last-child{background:#255c7c}.contact-box{background:#122f46;-webkit-backdrop-filter:none;backdrop-filter:none}
  header:not(.site-header),.site-header{animation:none}
-}
-
-/* Cool blue and silver grounds; no overlays or extra requests. */
-.kc-stories,.services,.episodes,.about,.team,.values,.social-highlights{background-color:#e4f0f8}
-.statement{background-color:#173a55}
-.contact{background-color:#a9cce2}
-
-/* Keep the familiar warm brand accents legible against the new cool surfaces. */
-.hero h1 em,.hero .eyebrow,.kc-stories .eyebrow,.services .eyebrow,.episodes .eyebrow,.about .eyebrow,.team .eyebrow,.values .eyebrow,.social-highlights .eyebrow,.contact .eyebrow,.service b,.value b,.person .role{color:#8b3b0c}
-.hero-meta span,.kc-stories .section-head p,.services .section-head p,.episodes .section-head p,.about .section-head p,.team .section-head p,.values .section-head p,.social-highlights .section-head p,.service p,.value p,.person p{color:#51483f}
-/* Strong blue glass with softened silver reflections and readable light surfaces. */
-.hero{background:radial-gradient(circle at 96% 12%,#72b9ee88 0 3px,transparent 4px),radial-gradient(circle at 91% 22%,#b7c9dc99 0 4px,transparent 5px),radial-gradient(circle at 85% 9%,#2384c777 0 3px,transparent 4px),radial-gradient(ellipse at 80% 22%,#69b6e8 0,transparent 45%),radial-gradient(ellipse at 10% 80%,#b4daf4 0,transparent 45%),linear-gradient(120deg,#e6f3fd,#b9dffa 70%,#8bc2e8)}
-.kc-stories,.services,.episodes,.about,.team,.values,.social-highlights{background-color:#c5e3f8;background-image:radial-gradient(ellipse at 8% 12%,rgba(31,133,213,.38),transparent 47%),radial-gradient(ellipse at 94% 76%,rgba(104,155,191,.30),transparent 48%)}
-.contact{background-color:#8fc4e8;background-image:radial-gradient(ellipse at 12% 18%,#bce3fb 0,transparent 50%),radial-gradient(ellipse at 90% 80%,#4c9dd3 0,transparent 45%)}
-.service{border-top-color:#1267a5}.person{border-top-color:#145783}.person:nth-child(2),.person:nth-child(5){border-top-color:#167bb9}.toc{border-top-color:#167bb9}
-@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
- header:not(.site-header),.site-header{background-color:rgba(193,226,249,.91);background-image:linear-gradient(112deg,rgba(237,247,255,.13),rgba(255,255,255,.02) 29%,rgba(57,158,226,.48) 51%,rgba(190,207,220,.08) 72%,rgba(232,244,252,.04));border-bottom-color:rgba(31,112,170,.55)}
- .service,.kc-story,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{background-color:rgba(219,239,253,.91);background-image:linear-gradient(135deg,rgba(237,247,255,.11),rgba(255,255,255,.01) 42%,rgba(232,244,252,.06)),radial-gradient(ellipse at 95% 5%,rgba(49,151,222,.42),transparent 50%),radial-gradient(ellipse at 2% 98%,rgba(159,187,211,.08),transparent 45%);border-color:rgba(41,118,177,.47)}
- .episode-card{background-color:rgba(219,239,253,.94);background-image:linear-gradient(135deg,rgba(237,247,255,.12),rgba(209,232,250,.06) 55%,rgba(73,165,224,.4));border-color:rgba(41,118,177,.47);-webkit-backdrop-filter:none;backdrop-filter:none}
-}
-/* Quieter silver edge reflections; blue colour and existing glass blur stay intact. */
+}/* Cool blue and silver grounds; no overlays or extra requests. */
+.kc-stories,.services,.episodes,.about,.team,.values,.social-highlights{background-color:#e4f0f8}.statement{background-color:#173a55}.contact{background-color:#a9cce2}/* Keep the familiar warm brand accents legible against the new cool surfaces. */
+.hero h1 em,.hero .eyebrow,.kc-stories .eyebrow,.services .eyebrow,.episodes .eyebrow,.about .eyebrow,.team .eyebrow,.values .eyebrow,.social-highlights .eyebrow,.contact .eyebrow,.service b,.value b,.person .role{color:#8b3b0c}.hero-meta span,.kc-stories .section-head p,.services .section-head p,.episodes .section-head p,.about .section-head p,.team .section-head p,.values .section-head p,.social-highlights .section-head p,.service p,.value p,.person p{color:#51483f}/* Strong blue glass with softened silver reflections and readable light surfaces. */
+.hero{background:radial-gradient(circle at 96% 12%,#72b9ee88 0 3px,transparent 4px),radial-gradient(circle at 91% 22%,#b7c9dc99 0 4px,transparent 5px),radial-gradient(circle at 85% 9%,#2384c777 0 3px,transparent 4px),radial-gradient(ellipse at 80% 22%,#69b6e8 0,transparent 45%),radial-gradient(ellipse at 10% 80%,#b4daf4 0,transparent 45%),linear-gradient(120deg,#e6f3fd,#b9dffa 70%,#8bc2e8)}.kc-stories,.services,.episodes,.about,.team,.values,.social-highlights{background-color:#c5e3f8;background-image:radial-gradient(ellipse at 8% 12%,rgba(31,133,213,.38),transparent 47%),radial-gradient(ellipse at 94% 76%,rgba(104,155,191,.30),transparent 48%)}.contact{background-color:#8fc4e8;background-image:radial-gradient(ellipse at 12% 18%,#bce3fb 0,transparent 50%),radial-gradient(ellipse at 90% 80%,#4c9dd3 0,transparent 45%)}.service{border-top-color:#1267a5}.person{border-top-color:#145783}.person:nth-child(2),.person:nth-child(5){border-top-color:#167bb9}.toc{border-top-color:#167bb9}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header:not(.site-header),.site-header{background-color:rgba(193,226,249,.91);background-image:linear-gradient(112deg,rgba(237,247,255,.13),rgba(255,255,255,.02) 29%,rgba(57,158,226,.48) 51%,rgba(190,207,220,.08) 72%,rgba(232,244,252,.04));border-bottom-color:rgba(31,112,170,.55)}.service,.kc-story,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{background-color:rgba(219,239,253,.91);background-image:linear-gradient(135deg,rgba(237,247,255,.11),rgba(255,255,255,.01) 42%,rgba(232,244,252,.06)),radial-gradient(ellipse at 95% 5%,rgba(49,151,222,.42),transparent 50%),radial-gradient(ellipse at 2% 98%,rgba(159,187,211,.08),transparent 45%);border-color:rgba(41,118,177,.47)}.episode-card{background-color:rgba(219,239,253,.94);background-image:linear-gradient(135deg,rgba(237,247,255,.12),rgba(209,232,250,.06) 55%,rgba(73,165,224,.4));border-color:rgba(41,118,177,.47);-webkit-backdrop-filter:none;backdrop-filter:none}
+}/* Quieter silver edge reflections; blue colour and existing glass blur stay intact. */
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
  header:not(.site-header),.site-header{box-shadow:0 10px 30px rgba(25,60,90,.15),inset 0 1px 0 rgba(232,244,252,.19),inset 0 -1px 0 rgba(232,244,252,.09)}
  .service,.kc-story,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{box-shadow:0 16px 34px rgba(30,63,93,.16),0 3px 9px rgba(30,63,93,.08),inset 0 1px 0 rgba(232,244,252,.19),inset 1px 0 0 rgba(232,244,252,.10),inset 0 -1px 0 rgba(102,155,193,.16)}
  .episode-card{box-shadow:0 16px 34px rgba(30,63,93,.16),inset 0 1px 0 rgba(232,244,252,.19),inset 1px 0 0 rgba(232,244,252,.10)}
  .statement article{border-color:rgba(232,244,252,.14);box-shadow:0 16px 34px #142b4040,inset 0 1px 0 rgba(232,244,252,.12),inset 1px 0 0 rgba(232,244,252,.06)}
  .contact-box{border-color:rgba(232,244,252,.16);box-shadow:0 18px 40px #315c7a55,inset 0 1px 0 rgba(232,244,252,.12),inset 1px 0 0 rgba(232,244,252,.06)}
-}
-/* An opaque, filter-free option remains available for reduced transparency. */
+}/* An opaque,filter-free option remains available for reduced transparency. */
 @media (prefers-reduced-transparency:reduce){
  header:not(.site-header),.site-header,.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc,.kc-mobile-menu .kc-menu-panel{background:#e2f2fd;-webkit-backdrop-filter:none;backdrop-filter:none}
-}
-/* Border-free glass surfaces: keep blue colour, blur and soft depth without
+}/* Border-free glass surfaces: keep blue colour,blur and soft depth without
    decorative outlines or inset edge strokes. Controls keep their own borders
    and keyboard focus indicators; the mobile menu retains a shadow boundary. */
-header:not(.site-header),.site-header{border-bottom:0;box-shadow:0 10px 30px rgba(25,60,90,.15)}
-.hero,.site-header+.hero,.site-header~main .hero{border-bottom:0}
-.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{
+header:not(.site-header),.site-header{border-bottom:0;box-shadow:0 10px 30px rgba(25,60,90,.15)}.hero,.site-header+.hero,.site-header~main .hero{border-bottom:0}.service,.kc-story,.episode-card,.person,.value,.value:nth-child(odd),.social-work:not(.poster),.article-layout article,.toc{
  border:0;box-shadow:0 16px 34px rgba(30,63,93,.16),0 3px 9px rgba(30,63,93,.08)
-}
-.kc-story-top,.social-work.poster,.update-card,.next{border:0}
-.statement article,.statement article:last-child{border:0;box-shadow:0 16px 34px #142b4040}
-.contact-box{border:0;box-shadow:0 18px 40px #315c7a55}
-.hero .logo-card{border:0;box-shadow:0 20px 45px #315c7a38}
-.kc-mobile-menu .kc-menu-panel{border:0;box-shadow:0 8px 24px #0003}
+}.kc-story-top,.social-work.poster,.update-card,.next{border:0}.statement article,.statement article:last-child{border:0;box-shadow:0 16px 34px #142b4040}.contact-box{border:0;box-shadow:0 18px 40px #315c7a55}.hero .logo-card{border:0;box-shadow:0 20px 45px #315c7a38}.kc-mobile-menu .kc-menu-panel{border:0;box-shadow:0 8px 24px #0003}
 @media(max-width:620px){.hero .logo-card{border:0;box-shadow:0 12px 28px #315c7a38}}
